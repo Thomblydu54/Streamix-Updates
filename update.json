@@ -1,0 +1,7 @@
+{
+  "versionCode": 3,
+  "versionName": "2.1.0",
+  "apk": "Streamix-2.1.0.apk",
+  "sha256": "517945cc950d137e272f73da9b019c66fb3a4120b57039b71fba68460d2ed31a",
+  "notes": "Ajout du système de mise à jour intégré, chargement progressif des affiches et améliorations du lecteur et de la synchronisation."
+}
